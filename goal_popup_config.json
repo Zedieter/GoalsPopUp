@@ -1,0 +1,44 @@
+{
+  "daily_popup_time": "10:00",
+  "goals_text": "Workout - 6:35 - 8:00 (If needed)\nEat 8:00 - 8:20 - Smoothie\nFinish calc - 8:30 - 10:00\nDebug programming - 10:00 - 11:00",
+  "reminder_times": [],
+  "start_minimized": false,
+  "goals": [
+    {
+      "text": "Workout - 6:35 - 8:00 (If needed)",
+      "done": false
+    },
+    {
+      "text": "Eat 8:00 - 8:20 - Smoothie",
+      "done": false
+    },
+    {
+      "text": "Finish calc - 8:30 - 10:00",
+      "done": false
+    },
+    {
+      "text": "Debug programming - 10:00 - 11:00",
+      "done": false
+    }
+  ],
+  "templates": {
+    "This is a test": [
+      "Test",
+      "Poop a lot?"
+    ],
+    "Test2": [
+      "Meow",
+      "Cry",
+      "Sing",
+      "Smile a whole lot!"
+    ],
+    "Weekly": [
+      "Academic success - I want to get a C or above in Calc 2.",
+      "Socializing – I want to go to one club a week (new or not) and I want to hangout with friends twice a week. It can be short or long.",
+      "Fitness -  I want to workout at least 3 times a week. I also want to eat in a surplus.",
+      "Mental health – Journal daily with photos. 3 minutes of box breathing when stressed a day.",
+      "Financial – Track my weekly spending",
+      "Creativity – Do something fun once per week. Play guitar, go thrifting, etc.."
+    ]
+  }
+}
